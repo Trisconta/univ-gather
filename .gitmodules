@@ -16,3 +16,6 @@
 [submodule "misc/json-and"]
 	path = misc/json-and
 	url = ../json-and.git
+[submodule "pub/gnamespace"]
+	path = pub/gnamespace
+	url = ../gnamespace
