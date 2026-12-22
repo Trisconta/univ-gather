@@ -4,19 +4,21 @@
 [submodule "uvast/m3iso"]
 	path = uvast/m3iso
 	url = ../m3iso
-	role = optional
+	role = opt-in
 [submodule "uvast/cldr"]
 	path = uvast/cldr
 	url = ../cldr
-	role = optional
+	role = opt-in
 [submodule "uvast/uv-json"]
 	path = uvast/uv-json
 	url = ../uv-json
-	role = optional
+	role = opt-in
 [submodule "misc/pt/copilot-gratis"]
 	path = misc/pt/copilot-gratis
 	url = ../copilot-gratis
+	role = optional
 	update = none
+	description = "pt: Dicas publicas para todos"
 [submodule "misc/json-and"]
 	path = misc/json-and
 	url = ../json-and
